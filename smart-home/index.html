@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simulasi Smart Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css"></head><body><canvas id="fly" aria-hidden="true"></canvas><main>
+<header><img src="logo.svg" alt="Logo Smart Home" width="34" height="34"><div class="brand"><b>Smart Home</b><small>Projek Kelompok 4</small></div><nav id="nav"></nav><button type="button" id="devbtn" aria-label="Developer">&lt;/&gt;</button></header>
+<p id="sub"></p>
+<div id="v0">
+<section class="hero"><div><h1>Simulasi Rumah Pintar</h1><p>Ada asap, pintu terbuka, atau kamar gelap? Pilih kejadiannya dan lihat bagaimana rumah bereaksi.</p><a class="btn main" href="#kejadian">Pilih kejadian</a> <a class="btn" href="#peta">Lihat peta</a></div><div class="ring"><img src="logo.svg" alt=""></div></section>
+<div id="out" aria-live="polite"></div>
+<section class="panel"><b id="story"></b><small id="lat"></small></section>
+<section class="panel" id="kejadian"><h2>Pilih kejadian</h2><div id="ex" class="grid"></div></section>
+<section class="panel" id="peta"><h2>Peta sambungan</h2><small>Garis terang adalah jalan tercepat pesan. Angka adalah lama kirim dalam milidetik (data contoh).</small><svg id="g" class="map" viewBox="0 0 720 470" role="img" aria-label="Peta sambungan perangkat"></svg></section>
+<section class="panel"><h2>Keadaan rumah</h2><small>Ketuk kartu untuk mengubah “ya” atau “tidak”.</small><div id="in" class="grid"></div></section>
+</div>
+<section class="panel" id="v2" hidden><h2>Urutan tanya-jawab</h2><small>Rumah bertanya satu per satu sampai menemukan tindakan.</small><div id="tree"></div></section>
+<section class="panel" id="v3" hidden><h2>Aturan rumah</h2><small>Kartu bercahaya berarti syaratnya sedang terpenuhi.</small><div id="f"></div></section>
+</main>
+<dialog id="dev"><button type="button" id="tutup" aria-label="Tutup">×</button><img src="avatar.jpg" alt="Foto profil Namm_"><h2>Namm_</h2><strong>Developer</strong><p>Simulasi Smart Home: lampu, sirene, dan kipas yang bereaksi sendiri.</p><div><span>Graf</span><span>Pohon keputusan</span><span>Boolean</span></div></dialog>
+<script src="script.js"></script>
+</body></html>
