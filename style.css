@@ -80,3 +80,27 @@ button:active,button:focus,button:focus-visible,.btn:active,.btn:focus,.grid but
 @media(prefers-reduced-motion:reduce){.ring::before,.ring::after{animation:none}}
 /* outline RGB kartu status atas, hanya saat aktif */
 #out .card.on{border:2px solid var(--rgb);box-shadow:0 0 16px var(--rgb)}
+/* desktop */
+@media(min-width:900px){
+main{max-width:1100px;padding-inline:24px}
+#v0{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:14px}
+#v0>*{grid-column:1/-1}
+#v0>#peta{grid-column:1}
+#v0>#peta+.panel{grid-column:2}
+.ring{width:290px}
+}
+/* handphone */
+@media(max-width:620px){
+main{padding:12px 12px 28px}
+.brand{margin-right:auto}
+#devbtn{margin-left:0}
+#nav{order:5;width:100%}
+#nav button{flex:1;padding:10px}
+.hero{text-align:center;padding-bottom:22px}
+.hero .ring{order:-1;width:170px}
+.hero p{margin-inline:auto}
+.btn{display:block;margin-top:8px}
+.panel{padding:12px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.map text{font-size:30px}
+}
